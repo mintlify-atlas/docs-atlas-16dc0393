@@ -1,0 +1,53 @@
+{
+  "projectType": "general",
+  "projectName": "Sustainable Island 2026",
+  "projectDescription": "A sustainability-focused initiative for creating environmentally responsible island communities",
+  "theme": "almond",
+  "primaryColor": "#2E7D32",
+  "lightColor": "#66BB6A",
+  "darkColor": "#1B5E20",
+  "navigation": {
+    "groups": [
+      {
+        "group": "Overview",
+        "pages": [
+          "introduction",
+          "vision"
+        ]
+      },
+      {
+        "group": "Getting Started",
+        "pages": [
+          "quickstart",
+          "contributing"
+        ]
+      },
+      {
+        "group": "Core Concepts",
+        "pages": [
+          "concepts/sustainability",
+          "concepts/community",
+          "concepts/environment"
+        ]
+      },
+      {
+        "group": "Resources",
+        "pages": [
+          "resources/guidelines",
+          "resources/faq"
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Environmental sustainability focus",
+    "Community-driven development",
+    "Green technology integration",
+    "Renewable energy solutions"
+  ],
+  "publicApiSurface": [
+    "Project documentation",
+    "Community guidelines",
+    "Sustainability principles"
+  ]
+}
